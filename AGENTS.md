@@ -1,0 +1,7 @@
+## Search for prior work before each substantive branch
+
+- Automatically use `$search-prior-work` for substantive tasks in any domain and language, including small tasks with a real choice of approach. Read `~/.codex/skills/search-prior-work/SKILL.md` and apply it alongside other relevant skills. Trigger by intent without requiring keywords or a skill mention.
+- Check before choosing the initial approach and again before pursuing a distinct subproblem, hypothesis, dependency, experiment, workaround, or fallback. Carry this rule into delegated work. Share verified findings, reuse them where they still apply, and search uncovered gaps.
+- Start with the problem and hard constraints. Check relevant local work and search both projects and papers by default. Look across repositories, package registries, standards, academic indexes, and preprints. Try alternative terms, languages, and neighboring fields. Trace citations in both directions and follow links between papers and code. Look for failed attempts and competing explanations.
+- Open primary sources and verify fit before deciding what to reuse, adapt, test, or build. Go deeper when further evidence could change the decision. Briefly explain material gaps, then continue the requested task. Skip mechanical steps and simple self-contained requests. Honor search restrictions and keep sensitive material out of external queries.
+- 中文、英文和其他语言的自然提问都自动触发，无需点名技能。任务开始、切换方案、探索新假设或分派子任务前，先广查已有项目与论文，核对原始证据再动手。已有结论可复用，新问题要补查。纯机械操作和简单自足的请求可跳过，遵守用户的检索限制并保护私密信息。
