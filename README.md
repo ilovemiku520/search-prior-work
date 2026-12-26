@@ -42,3 +42,7 @@ This is an instruction-based skill. Coverage depends on the model, available too
 将 [技能目录](skills/search-prior-work) 整体复制到 `~/.codex/skills/`，把 [AGENTS.md 中的规则](AGENTS.md) 追加到用户级或项目级的 `AGENTS.md`，保留已有内容。新开会话后，用中文、英文或其他语言正常提问即可。
 
 例如，直接说“帮我设计一个本地相册，既要识别压缩过的重复照片，也要支持误删恢复”。可以在工具记录里检查 Codex 是否分别查了图片识别与文件恢复的已有方案。中途出现新问题时补查，已有结论能用就复用。
+
+## License
+
+Original contributions are licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
